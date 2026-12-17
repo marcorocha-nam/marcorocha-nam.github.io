@@ -25,7 +25,7 @@ The [Visual Studio Code GitHub documentation](https://code.visualstudio.com/docs
 
 ### 3. Download the Minimal theme
 
-I opened the [Minimal theme source repository](https://github.com/pages-themes/minimal) and downloaded the project as a ZIP file rather than forking it. I could not fork the theme directly because the repository name `<github-username>.github.io` is already required for my personal Pages site.
+I opened the [Minimal theme source repository](https://github.com/pages-themes/minimal) and downloaded the project as a ZIP file rather than forking it.
 
 The [Minimal theme demo](https://pages-themes.github.io/minimal/) shows the theme before customization.
 
@@ -37,7 +37,7 @@ I unzipped the theme and copied its contents into the local `marcorocha-nam.gith
 
 ### 5. Configure the theme and portfolio details
 
-I configured `_config.yml` to use `jekyll-theme-minimal`. I set the site title, description, headshot file, and download-button preference. I replaced `assets/img/logo.png` with my headshot while retaining the original file name.
+I configured `_config.yml` to use `jekyll-theme-minimal`. I set the site title, description, headshot file, and download-button preference. The logo setting points to my headshot at `/assets/img/linkedin photo.jpg`.
 
 The theme's [README and configuration variables](https://github.com/pages-themes/minimal#usage) explain which settings Jekyll reads when building the site.
 
@@ -77,7 +77,7 @@ I committed and pushed `index.md` and the subpage folder to GitHub. In the **Act
 
 ## Screenshots and Resources
 
-The screenshots below document the base theme and the completed Milestone I portfolio.
+The screenshots in steps 3 and 7 document the base theme and the completed Milestone I portfolio.
 
 - The first screenshot shows the unmodified Minimal theme demo.
 - The second screenshot shows my personalized portfolio with my name, headshot, and professional sections.

@@ -6,6 +6,16 @@ layout: default
 
 Commercial leader in global shipping and logistics, experienced in business performance, network strategy, negotiations, and international team leadership.
 
+## Projects
+
+### [Freight costs at month-end](./om621/)
+
+How much freight cost is missing when the books close? I analyzed 208,799 shipment records in Python and Power BI. Invoices dated after the shipping month accounted for **75.3% of total charges**. Explore the OM 621 case study, storyboard and interactive report files.
+
+### [How I built my GitHub Pages portfolio](./how-i-built-my-e-portfolio/)
+
+A step-by-step guide to customizing a Jekyll theme, creating Markdown subpages and checking the published site.
+
 ## Work Experience
 
 ### A.P. Møller-Maersk
@@ -24,15 +34,11 @@ Commercial leader in global shipping and logistics, experienced in business perf
 - Six Sigma Green Belt — Maersk Process Excellence Academy.
 - Mastering Design Thinking — MIT Executive Education.
 
-## Selected Projects
+## Shipping network projects
 
 1. Redesigned shipping networks to improve profitability and capacity utilization.
 2. Launched a containerized banana service from Ecuador to the Black Sea.
 3. Supported Hamburg Süd integration and ocean-forwarding integration.
-
-## Projects
-
-Read my guide, [How I Built My GitHub Pages E-Portfolio](./how-i-built-my-e-portfolio/), for the steps and resources used to create this site.
 
 ## Skills
 
