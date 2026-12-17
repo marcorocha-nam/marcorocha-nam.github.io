@@ -15,7 +15,7 @@ For OM 621, I used a Mattel consulting scenario to frame the decision, tested in
 
 The scenario is hypothetical. The figures come from the course dataset and describe historical billing patterns. They do not represent Mattel’s actual spending.
 
-[Download the full OM 621 project (ZIP)](./OM621-Assignments.zip)
+[View the project on GitHub](https://github.com/marcorocha-nam/OM621-Assignments) or [download the full OM 621 project (ZIP)](./OM621-Assignments.zip)
 
 ## Assignment 1 · A three-minute briefing for the supply chain director
 
